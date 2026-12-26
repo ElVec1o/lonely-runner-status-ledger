@@ -1,0 +1,18 @@
+name: ledger-check
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and run the checker
+        run: bash scripts/check.sh
+      - name: Views are up to date
+        run: |
+          python3 scripts/build_views.py .
+          git diff --exit-code -- ledger.json LEDGER.md
+      - name: Checksums match
+        run: sha256sum -c SHA256SUMS

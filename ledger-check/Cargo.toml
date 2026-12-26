@@ -1,0 +1,11 @@
+[package]
+name = "ledger-check"
+version = "0.1.0"
+edition = "2021"
+description = "Schema and consistency checker for ledger.tsv of the lonely-runner status ledger"
+license = "Apache-2.0"
+
+[dependencies]
+
+[profile.release]
+opt-level = 2
