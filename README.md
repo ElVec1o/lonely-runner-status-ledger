@@ -1,6 +1,6 @@
 # Lonely runner status ledger
 
-A sourced, dated record of the state of the Lonely Runner Conjecture (LRC): proven cases by number of runners, the shifted variant and its counterexamples, complexity results, covering and classification results, spectrum tables, and formalisations in Lean 4. Version 0.1.0 (2026-12-26). Maintainer: Vico Bonfioli (GitHub: ElVec1o). Not peer reviewed.
+A sourced, dated record of the state of the Lonely Runner Conjecture (LRC): proven cases by number of runners, the shifted variant and its counterexamples, complexity results, covering and classification results, spectrum tables, and formalisations in Lean 4. Version 0.1.1 (2026-12-26). Maintainer: Vico Bonfioli (GitHub: ElVec1o). Not peer reviewed.
 
 The ledger states what a source says and what the maintainer checked. It does not rank people, does not assign priority, and does not judge the correctness of work that the maintainer has not checked. Every row carries the exact statement, who stated it, where (DOI, arXiv identifier or URL), the date of the source, a status label, and a line "what we checked". Nothing in it bears on the truth of the conjecture.
 
@@ -42,7 +42,7 @@ A row about work of another author never says that the work contains an error or
 * Two Zenodo records of other authors' work and several journal dates were read from metadata only; the notes say where this applies. References that could not be verified are marked UNVERIFIED in the `verification` or `notes` column.
 * The ledger may be incomplete. Absence of a result does not mean it does not exist.
 
-## Counts (version 0.1.0, 46 rows)
+## Counts (version 0.1.1, 46 rows)
 
 PROVED-published 3, PROVED-unrefereed 17, CLAIMED-unverified 5, FORMALISED-Lean 15, COMPUTED 5, FALSE 1.
 
@@ -60,7 +60,7 @@ bash scripts/make_sums.sh      # regenerate SHA256SUMS
 
 Cite the ledger and the version, and cite the original sources of each result you use; the ledger is a finding aid, not a replacement for the sources.
 
-> Bonfioli, V. (2026). Lonely runner status ledger, version 0.1.0. https://github.com/ElVec1o/lonely-runner-status-ledger (DOI to be added on release; see `CITATION.cff`).
+> Bonfioli, V. (2026). Lonely runner status ledger, version 0.1.1. https://github.com/ElVec1o/lonely-runner-status-ledger (DOI to be added on release; see `CITATION.cff`).
 
 ## How to report a correction
 
