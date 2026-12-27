@@ -25,3 +25,15 @@ Content, 49 rows (3 added, 2 changed):
 * Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
 
 DOI of version 0.1.2: 10.5281/zenodo.25694084 (read from the Zenodo API after the release; the archive record is dated 2026-12-27 in UTC). Recorded in a commit after the tag; the tag v0.1.2 is unchanged.
+
+## 0.1.3 (2026-12-28)
+
+Content, 51 rows (2 added, 5 changed):
+
+* CPLX-008 (new): shifted-threshold repository v1.3.0 (DOI 10.5281/zenodo.25694142, concept 10.5281/zenodo.25613689): S1 multiplicative-gap hardness for the shifted problem (NP-hard, not NP-complete; thresholds 1/32 and 43 ln n / n; weak hardness) and G1 constant-gap hardness for the unshifted problem; Rossner-Seifert 1996 and Eisenbrand-Rothvoss 2009 as related work only; relation to Silver Theorem 8.1 stated as dated facts.
+* CPLX-009 (new): Lean status of S1 and G1 as stated in the repository: the semantic S1 and G1 theorems have no hardness content; the content is in G1_PT, gap_np_hard, gap_np_hard_tm, gap_np_hard_pos (a >= 53); no polynomial-time map for the shifted gap in Lean; CI run 51992010976 recorded as a dated fact (helper repository private).
+* WORST-002 (changed): source replaced by the public record ElVec1o/lrc-s6-worst-time-lean v1.0.0, DOI 10.5281/zenodo.25698706 (concept 10.5281/zenodo.25698705); upper bound only; the list of what is not covered (N_5 layer not recompiled, definition-level reading of Dubats' S_6, generators reviewed by sessions and not by Lean, lower bound not included) is in the row; dated CI facts kept.
+* WORST-004 (note added): one-line status note on unreleased development-tree conditional Lean work; the label is unchanged; a replay in progress is not claimed.
+* CPLX-004, SHIFT-004, CPLX-005 (notes only): the concept DOI of the Silver archive (10.5281/zenodo.25305946) is added next to the cited version DOI 25420817 (v3.0.0); CPLX-005 points to CPLX-008 and CPLX-009. No other change to old rows.
+* README: scope note now says that CI helper repositories are private after use and that the public sources are the released DOI repositories; counts and citation updated.
+* Checks: DOIs 10.5281/zenodo.25694142 and 10.5281/zenodo.25698706 read from the Zenodo API on 2026-12-28; `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
