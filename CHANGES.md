@@ -37,3 +37,5 @@ Content, 51 rows (2 added, 5 changed):
 * CPLX-004, SHIFT-004, CPLX-005 (notes only): the concept DOI of the Silver archive (10.5281/zenodo.25305946) is added next to the cited version DOI 25420817 (v3.0.0); CPLX-005 points to CPLX-008 and CPLX-009. No other change to old rows.
 * README: scope note now says that CI helper repositories are private after use and that the public sources are the released DOI repositories; counts and citation updated.
 * Checks: DOIs 10.5281/zenodo.25694142 and 10.5281/zenodo.25698706 read from the Zenodo API on 2026-12-28; `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
+
+DOI of version 0.1.3: 10.5281/zenodo.25700009 (read from the Zenodo API after the release). Recorded in a commit after the tag; the tag v0.1.3 is unchanged.
