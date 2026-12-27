@@ -1,6 +1,6 @@
 # Verification report for ledger rows CASES-009 to CASES-012
 
-Version 0.1.0, 2026-12-26. Maintainer: Vico Bonfioli (GitHub: ElVec1o). Written with AI assistance (Anthropic's Claude models); the computations were run by AI-written Rust programs and external SAT solvers under the direction of the maintainer. Not peer reviewed.
+Version 0.1.2 (Sections 1 to 6 as of version 0.1.0, 2026-12-26; Section 7 added 2026-12-28). Maintainer: Vico Bonfioli (GitHub: ElVec1o). Written with AI assistance (Anthropic's Claude models); the computations were run by AI-written Rust programs and external SAT solvers under the direction of the maintainer. Not peer reviewed.
 
 ## 0. Scope and wording
 
@@ -53,3 +53,17 @@ Reduction (ours, with controls against brute force on grids up to 3 * 2^7): Chin
 ## 6. Limits
 
 The reductions are ours and rest on our reading of the statements; if the author's statements differ from our reading, our results concern our reading. All integer computations are exact; the results for sections 4.1 and 4.2 are outputs of exhaustive searches whose correctness rests on the controls listed, not on a formal proof. No Lean was used for any computation in this report.
+
+## 7. Update of 2026-12-28 (version 0.1.2): rows CASES-012 items closed under our reading
+
+Same conventions as Section 0: computations on named inputs under our reading of statements of D. H. Silver; nothing here concerns the correctness of his manuscript, proofs, code or certificates. The searches are the exhaustive dyadic-cover search of Section 4.2 run on GitHub Actions (one gap case per shard, g = 1 to 127, controls job green in every run), with engine commit 529792e.
+
+| profile | positions | gap cases | nodes | covers | CI run |
+|---|---|---|---|---|---|
+| [4,1] | at most 17 | 127 of 127 | 43,931,992,100 | 0 | 51935624696 |
+| [4,1,1] | at most 17 | 127 of 127 | 146,783,306,766 | 0 | 51935649661 |
+| [6] | at most 19 | 127 of 127 | 84,741,055,821 | 62, in 12 gap cases | 51935637373 |
+
+The 62 covers of profile [6] (g = 13: 4, 15: 2, 16: 4, 17: 6, 19: 18, 20: 4, 21: 8, 22: 6, 25: 4, 27: 2, 29: 2, 37: 2) were each passed through the second phase (residues modulo 3 of the 19 positions) using a leaf dump (CI run 52000783222 for the 60 leaves of the other gap cases, with gap 19 split into 16 sub-shards; a local run for the 2 leaves of g = 37). In all 62 cases the second phase finds no assignment that blocks all times. Node counts and cover counts of the dump runs equal those of the runs above. Under our reading the region (gap-canonical form, modulus 2^9, threshold 1/20, the pruning of the engine) therefore contains no blocked configuration for profile [6] at 19 positions, and none for [4,1] and [4,1,1] at 17 positions.
+
+Differences and caveats. (i) Older local counts for profile [6] at 19 positions, gap cases g = 8 to 11, were 6,017,671; 551,615,623; 3,905,807,139; 7,782,547,575 nodes, against 6,017,663; 551,615,277; 3,905,805,993; 7,782,540,049 in the CI runs and in the current build (0 covers in both); the old runs used an earlier build of the same program, and we did not identify which change caused the difference. (ii) An earlier internal note described two covers of g = 37 as having zero nonzero residues; the leaf dump shows they are killed by the second phase, as stated above. (iii) Still open: the 19-position region for profiles other than [6]; counterexamples with three or more positions not divisible by 3 in profiles other than [4], [5], [6]; the CI rerun of profile [4,2] for gap cases 77 to 127. This section does not establish Bound1536 for any profile.
