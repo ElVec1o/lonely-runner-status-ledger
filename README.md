@@ -1,6 +1,6 @@
 # Lonely runner status ledger
 
-A sourced, dated record of the state of the Lonely Runner Conjecture (LRC): proven cases by number of runners, the shifted variant and its counterexamples, complexity results, covering and classification results, spectrum tables, and formalisations in Lean 4. Version 0.1.2 (2026-12-28). Concept DOI (all versions): 10.5281/zenodo.25659948; version 0.1.1: 10.5281/zenodo.25659949. Maintainer: Vico Bonfioli (GitHub: ElVec1o). Not peer reviewed.
+A sourced, dated record of the state of the Lonely Runner Conjecture (LRC): proven cases by number of runners, the shifted variant and its counterexamples, complexity results, covering and classification results, spectrum tables, and formalisations in Lean 4. Version 0.1.2 (2026-12-28). Concept DOI (all versions): 10.5281/zenodo.25659948; version 0.1.1: 10.5281/zenodo.25659949; version 0.1.2: 10.5281/zenodo.25694084. Maintainer: Vico Bonfioli (GitHub: ElVec1o). Not peer reviewed.
 
 The ledger states what a source says and what the maintainer checked. It does not rank people, does not assign priority, and does not judge the correctness of work that the maintainer has not checked. Every row carries the exact statement, who stated it, where (DOI, arXiv identifier or URL), the date of the source, a status label, and a line "what we checked". Nothing in it bears on the truth of the conjecture.
 
@@ -60,7 +60,7 @@ bash scripts/make_sums.sh      # regenerate SHA256SUMS
 
 Cite the ledger and the version, and cite the original sources of each result you use; the ledger is a finding aid, not a replacement for the sources.
 
-> Bonfioli, V. (2026). Lonely runner status ledger, version 0.1.2. https://github.com/ElVec1o/lonely-runner-status-ledger. Concept DOI (all versions): https://doi.org/10.5281/zenodo.25659948. Version 0.1.1: https://doi.org/10.5281/zenodo.25659949. The version DOI of 0.1.2 is minted by the archive on release and is recorded in `CHANGES.md` and `CITATION.cff` in the next commit.
+> Bonfioli, V. (2026). Lonely runner status ledger, version 0.1.2. https://github.com/ElVec1o/lonely-runner-status-ledger. Concept DOI (all versions): https://doi.org/10.5281/zenodo.25659948. Version 0.1.1: https://doi.org/10.5281/zenodo.25659949. Version 0.1.2: https://doi.org/10.5281/zenodo.25694084.
 
 ## How to report a correction
 

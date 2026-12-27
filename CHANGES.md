@@ -23,3 +23,5 @@ Content, 49 rows (3 added, 2 changed):
 * README: counts, scope note for WORST-002 to WORST-004 (supporting repositories are CI helpers without release or DOI), citation text.
 * Shifted-threshold material: checked against the README of the repository lonely-runner-shifted-threshold on 2026-12-28 (latest release v1.2.0, 2026-12-26). Rows CPLX-005 and CPLX-006 already match it. The multiplicative-gap statement (S1) and the related G1 material are not in that README, not released, and therefore not in the ledger.
 * Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
+
+DOI of version 0.1.2: 10.5281/zenodo.25694084 (read from the Zenodo API after the release; the archive record is dated 2026-12-27 in UTC). Recorded in a commit after the tag; the tag v0.1.2 is unchanged.
