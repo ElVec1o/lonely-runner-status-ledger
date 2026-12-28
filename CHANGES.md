@@ -40,6 +40,19 @@ Content, 51 rows (2 added, 5 changed):
 
 DOI of version 0.1.3: 10.5281/zenodo.25700009 (read from the Zenodo API after the release). Recorded in a commit after the tag; the tag v0.1.3 is unchanged.
 
+## 0.1.6 (2026-12-29)
+
+Content, 56 rows (5 added). Rows for the releases v4.1.0 and v4.2.0 of D. H. Silver (repository silverdavi/lonely-runner, concept DOI 10.5281/zenodo.25305946):
+
+* SHIFT-005 (added, CLAIMED-unverified): shifted excess density beyond 1/88 and E(n) >= floor(n/88) for n >= 1,787,820, as stated in the short paper of release v4.1.0 (paper dated 2026-12-26; GitHub release 2026-12-27T03:34Z). The paper labels it as exact rational and integer arithmetic in a Python bundle, with no proof assistant. Dated facts only: our shifted-threshold repository v1.2.0 (SHIFT-003) was released 2026-12-26T00:12Z; the paper cites Bonfioli's lonely-runner-covering v1.6.0 (as a separate benchmark) and does not cite the shifted-threshold repository.
+* SHIFT-006 (added, COMPUTED): our recomputation of one named sub-claim: the principal-label coverage condition of Lemma 2.1 for the 24 listed rules, and their (T, g) pairs against Table 2; all 24 pass. Per-label savings, joint packing, the density and the finite cutoff were not recomputed; the bundle scripts were not run by us.
+* CHAIN-001 (added, CLAIMED-unverified): at most floor(N/13) doubling chains give clear measure > 1/625, labelled Lean 4 FULL by the author (release v4.2.0, 2026-12-27T11:05Z). Lean sources were read as text only, not compiled; a text search found none of sorry, admit, native_decide, axiom, unsafe, opaque in the 7 modules.
+* CHAIN-002 (added, COMPUTED): exact clear measures for instances (chain lengths 12 to 21; N = 26, 27, 39 minima over odd heads); all far above 1/625; instances in a small range, not a test of the theorem.
+* ZONO-001 (added, CLAIMED-unverified): dilation 4/3 for five-dimensional cosimple zonotopes (Question 1.17 of Blanco, Criado and Santos), release v4.2.0. The author labels the Lean spine as Lean 4 and the finite base cases as audited C++17 and Python searches; the Lean main theorems take the four base predicates as hypotheses, as the paper states. The search sources named in the paper were not found in the repository tree at the tag.
+* Dated fact, Zenodo: re-read 2026-12-28 19:10 UTC (machine clock), concept 10.5281/zenodo.25305946 lists records 25305947 and 25420817 (v3.0.0, 2026-12-19) only; there is no version record for v4.0.0, v4.1.0 or v4.2.0, so the rows cite the concept DOI and the GitHub release tags. GitHub release dates re-read from the releases API the same day: v4.1.0 2026-12-27T03:34:40Z, v4.2.0 2026-12-27T11:05:59Z.
+* Counts: 56 rows, CLAIMED-unverified 8, COMPUTED 7, FORMALISED-Lean 19. No existing row changed. The ledger makes no statement on the correctness of these works; the rows record what the author states, dated, and what we recomputed.
+* Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
+
 ## 0.1.5 (2026-12-29)
 
 Content, 51 rows (2 changed):

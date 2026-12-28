@@ -1,6 +1,6 @@
 # Lonely runner status ledger
 
-A sourced, dated record of the state of the Lonely Runner Conjecture (LRC): proven cases by number of runners, the shifted variant and its counterexamples, complexity results, covering and classification results, spectrum tables, and formalisations in Lean 4. Version 0.1.5 (2026-12-29). Concept DOI (all versions): 10.5281/zenodo.25659948; version 0.1.1: 10.5281/zenodo.25659949; version 0.1.2: 10.5281/zenodo.25694084; version 0.1.3: 10.5281/zenodo.25700009; version 0.1.4: 10.5281/zenodo.25722705; version 0.1.5: 10.5281/zenodo.25725989. Maintainer: Vico Bonfioli (GitHub: ElVec1o). Not peer reviewed.
+A sourced, dated record of the state of the Lonely Runner Conjecture (LRC): proven cases by number of runners, the shifted variant and its counterexamples, complexity results, covering and classification results, spectrum tables, doubling-chain and zonotope statements recorded as dated claims of their authors, and formalisations in Lean 4. Version 0.1.6 (2026-12-29). Concept DOI (all versions): 10.5281/zenodo.25659948; version 0.1.1: 10.5281/zenodo.25659949; version 0.1.2: 10.5281/zenodo.25694084; version 0.1.3: 10.5281/zenodo.25700009; version 0.1.4: 10.5281/zenodo.25722705; version 0.1.5: 10.5281/zenodo.25725989. Maintainer: Vico Bonfioli (GitHub: ElVec1o). Not peer reviewed.
 
 The ledger states what a source says and what the maintainer checked. It does not rank people, does not assign priority, and does not judge the correctness of work that the maintainer has not checked. Every row carries the exact statement, who stated it, where (DOI, arXiv identifier or URL), the date of the source, a status label, and a line "what we checked". Nothing in it bears on the truth of the conjecture.
 
@@ -43,9 +43,9 @@ A row about work of another author never says that the work contains an error or
 * Two Zenodo records of other authors' work and several journal dates were read from metadata only; the notes say where this applies. References that could not be verified are marked UNVERIFIED in the `verification` or `notes` column.
 * The ledger may be incomplete. Absence of a result does not mean it does not exist.
 
-## Counts (version 0.1.5, 51 rows)
+## Counts (version 0.1.6, 56 rows)
 
-PROVED-published 3, PROVED-unrefereed 18, CLAIMED-unverified 5, FORMALISED-Lean 19, COMPUTED 5, FALSE 1.
+PROVED-published 3, PROVED-unrefereed 18, CLAIMED-unverified 8, FORMALISED-Lean 19, COMPUTED 7, FALSE 1.
 
 ## Checking the ledger
 
@@ -61,7 +61,7 @@ bash scripts/make_sums.sh      # regenerate SHA256SUMS
 
 Cite the ledger and the version, and cite the original sources of each result you use; the ledger is a finding aid, not a replacement for the sources.
 
-> Bonfioli, V. (2026). Lonely runner status ledger, version 0.1.5. https://github.com/ElVec1o/lonely-runner-status-ledger. Concept DOI (all versions): https://doi.org/10.5281/zenodo.25659948. Version 0.1.1: https://doi.org/10.5281/zenodo.25659949. Version 0.1.2: https://doi.org/10.5281/zenodo.25694084. Version 0.1.3: https://doi.org/10.5281/zenodo.25700009. Version 0.1.4: https://doi.org/10.5281/zenodo.25722705. Version 0.1.5: https://doi.org/10.5281/zenodo.25725989.
+> Bonfioli, V. (2026). Lonely runner status ledger, version 0.1.6. https://github.com/ElVec1o/lonely-runner-status-ledger. Concept DOI (all versions): https://doi.org/10.5281/zenodo.25659948. Version 0.1.1: https://doi.org/10.5281/zenodo.25659949. Version 0.1.2: https://doi.org/10.5281/zenodo.25694084. Version 0.1.3: https://doi.org/10.5281/zenodo.25700009. Version 0.1.4: https://doi.org/10.5281/zenodo.25722705. Version 0.1.5: https://doi.org/10.5281/zenodo.25725989.
 
 ## How to report a correction
 

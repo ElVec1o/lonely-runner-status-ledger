@@ -166,6 +166,26 @@ Generated from `ledger.tsv` by `scripts/build_views.py`. Do not edit by hand; ed
 - Source verification: monograph text read 2026-12-26; zenodo-api+http-200 2026-12-26
 - Notes: Read from the text of the release v4.0.0 monograph (dated 2026-12-24) and its table row on shifted excess; the Lean status is as described by the author and was not examined by us. Our own density statement is SHIFT-003. Concept DOI of the Silver archive (all versions): 10.5281/zenodo.25305946; the version DOI cited in this row (25420817) is v3.0.0.
 
+### SHIFT-005: Shifted excess density beyond 1/88 and E(n) >= floor(n/88) (claimed)
+
+- Status: **CLAIMED-unverified** (source date 2026-12-27)
+- Statement: Short paper of release v4.1.0 (dated 2026-12-26 in the paper, GitHub release 2026-12-27): with E(n) = 1/Gamma(n) - (n+1) for n distinct positive integer velocities and free real phases, liminf E(n)/n >= A/(1-A) > 1/87.95392 (reciprocal 87.95391300159505) from 24 new rational-phase rules combined with 44 baseline rules over 28 auxiliary primes; E(n) >= floor(n/88) for every n >= 1,787,820 and explicit values up to n = 5*10^8; a second, greedy construction gives liminf E(n)/n > 1/87.965. Stated in the paper as exact rational and integer arithmetic in a Python 3.11+ bundle; the paper says it involves no formal proof assistant.
+- Who: D. H. Silver
+- Source: doi:10.5281/zenodo.25305946; https://github.com/silverdavi/lonely-runner/releases/tag/v4.1.0
+- What we checked: We have not checked this work and make no statement on its correctness. Under our reading we re-computed one named sub-claim, listed in SHIFT-006; nothing beyond that. Scripts of the bundle were not run by us.
+- Source verification: github-release-api re-read 2026-12-28 19:10 UTC; paper text (PDF and LaTeX) read 2026-12-29; Zenodo API re-read 2026-12-28 19:10 UTC (machine clock): concept 25305946 lists only records 25305947 and 25420817 (v3.0.0, 2026-12-19), no version record for v4.0.0, v4.1.0 or v4.2.0; the release notes name the concept DOI
+- Notes: Same E(n) as SHIFT-002 and SHIFT-003 (our reading of the definitions: both are 1/Gamma - (n+1) with n moving runners). Dated facts: our shifted-threshold repository v1.2.0 (SHIFT-003, densities 1/191 and 9/1271) was released 2026-12-26T00:12Z, this release 2026-12-27T03:34Z. The paper cites Poliakova, Czerwinski-Grytczuk, Kravitz, Silver v3.0.0, Fang, S.U. and our v1.6.0 release of lonely-runner-covering (shifted four-speed case); it does not cite the shifted-threshold repository. The paper dates our v1.6.0 as December 2026; the GitHub release is dated 2026-11-13.
+
+### SHIFT-006: Silver 24 double-duty rules: coverage condition recomputed under our reading
+
+- Status: **COMPUTED** (source date 2026-12-29)
+- Statement: For each of the 24 rows of repro/shifted_88/shifted/rules.txt (rows 44 to 67 of the paper) we re-ran the interval-coverage condition of the paper's Lemma 2.1: for every deleted seed q and both residues k in {1,3} the exact rational intervals [(-4-b)/m, (4-b)/m] of the installed velocities compatible with k (m = 4v/q integral, mk + a = 0 mod 4) cover [-1,1]; also the thresholds T and savings g = |E| - |I| against Table 2 of the paper.
+- Who: V. Bonfioli (ElVec1o) (re-computation of statements of D. H. Silver)
+- Source: doi:10.5281/zenodo.25305946; https://github.com/silverdavi/lonely-runner/releases/tag/v4.1.0
+- What we checked: Own Rust program with exact i128 rationals, reading the author's rules.txt as data: all 24 rows pass the coverage condition and all 24 pairs (T,g) agree with Table 2. This is the principal-label coverage only; the per-label savings F(floor(T/h)), the joint packing, the density A and the finite cutoff were not recomputed.
+- Source verification: own computation 2026-12-29 (SILVER_READ/code/rulecheck.rs, output SILVER_READ/out/rulecheck.out)
+- Notes: Under our reading of Lemma 2.1 as stated in the paper; the lemma itself is a direct substitution and was taken from the paper.
+
 ## Complexity
 
 ### CPLX-001: Unshifted loneliness is NP-complete (fixed threshold)
@@ -569,3 +589,37 @@ Generated from `ledger.tsv` by `scripts/build_views.py`. Do not edit by hand; ed
 - What we checked: not re-derived by us
 - Source verification: arxiv-abs 2026-12-26
 - Notes: Journal status not checked (UNVERIFIED).
+
+## Chains
+
+### CHAIN-001: Linearly many doubling chains: at most floor(N/13) chains clear above 1/N (claimed, Lean)
+
+- Status: **CLAIMED-unverified** (source date 2026-12-27)
+- Statement: Paper of release v4.2.0 (dated 2026-12-27), Theorem 1.1: for N >= 1, k = N-1 distinct positive integer speeds partitioned into at most floor(N/13) doubling chains h, 2h, 4h, ... have clear-time measure U_N(V) > 1/625; for arbitrary positive real speeds partitioned into at most floor(N/13) doubling chains there is t with ||vt|| > 1/N for all v. Corollary 1.2 (not Lean, audited by the author): at most floor(N/100) chains with ratios in {3, 3/2}, U_N >= 7/10000. The author labels the theorem Lean 4 FULL (package DoublingChainsN13, theorems doubling_chains_int_measure and doubling_chains_real_exists).
+- Who: D. H. Silver
+- Source: doi:10.5281/zenodo.25305946; https://github.com/silverdavi/lonely-runner/releases/tag/v4.2.0
+- What we checked: We have not checked this work and make no statement on its correctness. Lean sources were read as text only and not compiled by us; a text search found no sorry, admit, native_decide, axiom, unsafe or opaque token in the 7 modules (4,395 lines). Under our reading we re-computed instances, listed in CHAIN-002.
+- Source verification: github-release-api re-read 2026-12-28 19:10 UTC; paper and Lean text read 2026-12-29; Zenodo API re-read 2026-12-28 19:10 UTC (machine clock): concept 25305946 lists no version record for v4.2.0 (nor v4.0.0, v4.1.0; latest is v3.0.0, record 25420817); cite the concept DOI plus the GitHub tag
+- Notes: The paper states the previous bound as at most 9 chains for all k (at most 10 for k >= 79 or k in {19,20,21}) from his v3.0.0. The word doubling in this row is about chains of speeds h, 2h, 4h; it is not our doubling route for bad-set matchings. The paper does not cite our work.
+
+### CHAIN-002: Silver doubling chains: instance values recomputed under our reading
+
+- Status: **COMPUTED** (source date 2026-12-29)
+- Statement: Exact clear measures U_N(V) for V a union of doubling chains with odd heads, with N = |V|+1 and at most floor(N/13) chains: one chain of length L = 12..21 (N = 13..22) with up to 14 odd heads each, fewer for large L (all values 0.2577 to 0.2898), and the minimum over odd heads up to 15 (up to 9 for three chains) for the cases N = 26 (12+13), N = 27 (13+13) and N = 39 (12+12+14 and 13+13+12): minima 0.2654, 0.2668, 0.2764, 0.2752.
+- Who: V. Bonfioli (ElVec1o) (re-computation of statements of D. H. Silver)
+- Source: doi:10.5281/zenodo.25305946; https://github.com/silverdavi/lonely-runner/releases/tag/v4.2.0
+- What we checked: Own Rust programs, exact integer arithmetic on the grid of cell midpoints (all breakpoints of ||vt|| = 1/N are multiples of 1/(N lcm V)). All tested values are far above 1/625. These are instances in a small search range, not a test of the theorem, and no extremal configuration was searched.
+- Source verification: own computation 2026-12-29 (SILVER_READ/code/chainU.rs and multichainU.rs, outputs in SILVER_READ/out)
+- Notes: Remark 3.1 of the paper (999 speeds, N = 1000, 76 chains) was also checked by hand for its counts (975 + 24 speeds, 76 chains, 76*13 = 988 <= 999) and for the clearing time 1/157 + 1/(3H); not a program run.
+
+## Zonotopes
+
+### ZONO-001: Dilation 4/3 for five-dimensional cosimple zonotopes (claimed, Lean spine plus computer base)
+
+- Status: **CLAIMED-unverified** (source date 2026-12-27)
+- Statement: Paper of release v4.2.0, Theorem 1.3, addressing Question 1.17 of Blanco, Criado and Santos (arXiv:2603.24784v4): for every spanning cosimple integral list U in Z^{5 x n}, n >= 6, a strong 6-column integral list W in the lattice of U has W[-1,1]^6 inside rho K with rho <= 1 for S <= 511, rho <= 4/3 for 512 <= S <= 7775 and rho <= 1 + 2 S^(-1/5) <= 4/3 for S >= 7776 (S the normalized minor sum). The author labels the structural spine Lean 4 and the finite base cases audited C++17 and Python searches (36,045 higher-rank profiles, 21,986 seven-column profiles, 0 survivors).
+- Who: D. H. Silver
+- Source: doi:10.5281/zenodo.25305946; https://github.com/silverdavi/lonely-runner/releases/tag/v4.2.0
+- What we checked: We have not checked this work and make no statement on its correctness. Lean sources were read as text only and not compiled by us. Under our reading the Lean main theorems unit_containment_le_511 and four_thirds_dilation_all_n take the base predicates (SevenColUnitBase, SevenColFourThirdsBase, HigherRankSingletonBase, MinkowskiTwoSingletonLiftBase) as hypotheses; the paper says the same. The C++ and Python search sources named in the paper (rank.cpp, slopes.cpp, shadow.cpp, audit_rank.py) were not found in the cloned repository tree at tag v4.2.0.
+- Source verification: github-release-api re-read 2026-12-28 19:10 UTC; paper and Lean text read 2026-12-29
+- Notes: Related to his v4.0.0 12-dimensional counterexample to the same question. No overlap with our zonotope row CPLX-007 (covering radius of lonely-runner zonotopes) known to us; the word zonotope is shared, the statements differ.
