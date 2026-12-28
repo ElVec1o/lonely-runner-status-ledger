@@ -52,6 +52,7 @@ Content, 56 rows (5 added). Rows for the releases v4.1.0 and v4.2.0 of D. H. Sil
 * Dated fact, Zenodo: re-read 2026-12-28 19:10 UTC (machine clock), concept 10.5281/zenodo.25305946 lists records 25305947 and 25420817 (v3.0.0, 2026-12-19) only; there is no version record for v4.0.0, v4.1.0 or v4.2.0, so the rows cite the concept DOI and the GitHub release tags. GitHub release dates re-read from the releases API the same day: v4.1.0 2026-12-27T03:34:40Z, v4.2.0 2026-12-27T11:05:59Z.
 * Counts: 56 rows, CLAIMED-unverified 8, COMPUTED 7, FORMALISED-Lean 19. No existing row changed. The ledger makes no statement on the correctness of these works; the rows record what the author states, dated, and what we recomputed.
 * Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
+* DOI of this version: 10.5281/zenodo.25727333 (read from the Zenodo API on 2026-12-28, query by concept record 25659948; added in a commit after the tag).
 
 ## 0.1.5 (2026-12-29)
 
