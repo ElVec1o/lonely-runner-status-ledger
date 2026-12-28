@@ -48,3 +48,5 @@ Content, 51 rows (1 changed):
 * README: counts (FORMALISED-Lean 19, COMPUTED 5), scope note for WORST-004, citation text, version.
 * Wording: Dubats' S_k is our T_(k-1); his sequence is credited in WORST-001; no comparison with his S_7 statement is made.
 * Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
+
+DOI of version 0.1.4: 10.5281/zenodo.25722705 (read from the Zenodo API after the release). Recorded in a commit after the tag; the tag v0.1.4 is unchanged.
