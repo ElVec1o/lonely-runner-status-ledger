@@ -39,3 +39,12 @@ Content, 51 rows (2 added, 5 changed):
 * Checks: DOIs 10.5281/zenodo.25694142 and 10.5281/zenodo.25698706 read from the Zenodo API on 2026-12-28; `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
 
 DOI of version 0.1.3: 10.5281/zenodo.25700009 (read from the Zenodo API after the release). Recorded in a commit after the tag; the tag v0.1.3 is unchanged.
+
+## 0.1.4 (2026-12-28)
+
+Content, 51 rows (1 changed):
+
+* WORST-004 (changed): the label moves from "proved modulo assumptions, computed, not Lean" to "verified in Lean (CI replay), conditional on the assumptions listed in the row" (status FORMALISED-Lean). Dated facts: Lean theorem `Delta5.WorstTime.S7R.dubatsS_seven_eq_X : Bridge.dubatsS 7 = 26433/17672` without hypothesis in the statement; 49 machine statements (16 unit, 33 slab; 20,114,769 leaves in 6,302 parts) checked by the Lean kernel on GitHub Actions in a private helper repository (runs 52160712006, 52257337544, final run 52293637132 of 2026-12-28; about 137 job-hours); axioms propext, Classical.choice, Quot.sound. Not covered, as listed in the row: the reading of worstTime 6 (1/8) as Dubats' S_7, the use of N_5 = 2 and N_6 = 2 from their earlier replays, carried-over Lean pieces of earlier working sessions (cover table, slab lemma, tiles, lower bound), generators reviewed by working sessions and not by Lean, not refereed. The Lean sources are not yet released as a DOI record and no DOI is claimed.
+* README: counts (FORMALISED-Lean 19, COMPUTED 5), scope note for WORST-004, citation text, version.
+* Wording: Dubats' S_k is our T_(k-1); his sequence is credited in WORST-001; no comparison with his S_7 statement is made.
+* Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
