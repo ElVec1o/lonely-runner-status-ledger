@@ -40,6 +40,15 @@ Content, 51 rows (2 added, 5 changed):
 
 DOI of version 0.1.3: 10.5281/zenodo.25700009 (read from the Zenodo API after the release). Recorded in a commit after the tag; the tag v0.1.3 is unchanged.
 
+## Unreleased corrections since v0.1.6 (on main, 2026-12-29)
+
+These changes are on the main branch only. They are not in the v0.1.6 tag or its Zenodo archive (DOI 10.5281/zenodo.25727333); the next tagged version will carry them. 56 rows (2 changed). A correction and a sharpening of dated facts:
+
+* SHIFT-003 (corrected): versions 0.1.0 to 0.1.6 (including the v0.1.6 archive) gave v1.2.0 (DOI 10.5281/zenodo.25643511, 2026-12-26) as the source of the densities 1/191 and 9/1271. Both densities are already in v1.1.0 of the shifted-threshold repository (GitHub release 2026-12-25T22:26:50Z, Zenodo record 10.5281/zenodo.25642359 created 2026-12-25T22:26:55Z; both records read from the Zenodo API on 2026-12-29). The doi and date fields now point to v1.1.0; v1.2.0 is named in the notes as a later version. The note also lists the earlier public densities of D. H. Silver (v3.0.0 and v2.0.0) as dated facts.
+* SHIFT-005 (changed, notes only): dated relations made exact. His repository commit a405661 of 2026-12-16 17:11 UTC (contained in the tag and GitHub release v2.0.0, 2026-12-16 20:28 UTC) already contains the phased-window rules of Poliakova as files, the scale lattices 81^i 25^j b and 243^i 25^j b and the densities 1/141.41 and 1/141.06; our v1.0.0 is 2026-12-24 20:23, our v1.1.0 2026-12-25 22:26, his v4.1.0 2026-12-27 03:34.
+* Counts unchanged: 56 rows. No statement of priority is made for either side.
+* Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
+
 ## 0.1.6 (2026-12-29)
 
 Content, 56 rows (5 added). Rows for the releases v4.1.0 and v4.2.0 of D. H. Silver (repository silverdavi/lonely-runner, concept DOI 10.5281/zenodo.25305946):

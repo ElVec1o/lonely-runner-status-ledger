@@ -148,13 +148,13 @@ Generated from `ledger.tsv` by `scripts/build_views.py`. Do not edit by hand; ed
 
 ### SHIFT-003: Excess densities for the shifted problem (ours)
 
-- Status: **PROVED-unrefereed** (source date 2026-12-26)
+- Status: **PROVED-unrefereed** (source date 2026-12-25)
 - Statement: E_n >= (1/191 - o(1)) n from an extended 9-to-8 local rule and E_n >= (9/1271 - o(1)) n from an extended 19-to-17 rule (Remark 23 of the paper, qualified there).
 - Who: V. Bonfioli (ElVec1o)
-- Source: doi:10.5281/zenodo.25643511; https://github.com/ElVec1o/lonely-runner-shifted-threshold
+- Source: doi:10.5281/zenodo.25642359; https://github.com/ElVec1o/lonely-runner-shifted-threshold
 - What we checked: paper proof plus exact tests; not formalised in Lean; proofs AI-produced and not read by a human expert
-- Source verification: zenodo-api+http-200 2026-12-26
-- Notes: Qualifications (prime windows etc.) are in the paper. A larger density claim by another author is SHIFT-004.
+- Source verification: zenodo-api+http-200 2026-12-26; corrected 2026-12-29: records 25642359 (v1.1.0, created 2026-12-25T22:26:55Z) and 25643511 (v1.2.0, created 2026-12-26T00:12:12Z) re-read in the Zenodo API, GitHub release dates v1.1.0 2026-12-25T22:26:50Z and v1.2.0 2026-12-26T00:12:07Z
+- Notes: Correction (version 0.1.7): version 0.1.6 and earlier gave the source of these densities as v1.2.0 (DOI 10.5281/zenodo.25643511, 2026-12-26). The densities 1/191 and 9/1271 are already in v1.1.0 (DOI 10.5281/zenodo.25642359, GitHub release 2026-12-25 22:26:50 UTC; Remark 'Extended rules and excess densities; qualified'); v1.2.0 (2026-12-26 00:12:07 UTC) is a later version of the same repository. Qualifications (prime windows etc.) are in the paper. Earlier public density for the same E(n) by another author: SHIFT-004 (D. H. Silver, v3.0.0, 1/141.41, 2026-12-19) and his v2.0.0 (2026-12-16, see SHIFT-005); a larger density claim is SHIFT-005. No priority statement is made.
 
 ### SHIFT-004: Larger shifted excess density (claimed)
 
@@ -174,7 +174,7 @@ Generated from `ledger.tsv` by `scripts/build_views.py`. Do not edit by hand; ed
 - Source: doi:10.5281/zenodo.25305946; https://github.com/silverdavi/lonely-runner/releases/tag/v4.1.0
 - What we checked: We have not checked this work and make no statement on its correctness. Under our reading we re-computed one named sub-claim, listed in SHIFT-006; nothing beyond that. Scripts of the bundle were not run by us.
 - Source verification: github-release-api re-read 2026-12-28 19:10 UTC; paper text (PDF and LaTeX) read 2026-12-29; Zenodo API re-read 2026-12-28 19:10 UTC (machine clock): concept 25305946 lists only records 25305947 and 25420817 (v3.0.0, 2026-12-19), no version record for v4.0.0, v4.1.0 or v4.2.0; the release notes name the concept DOI
-- Notes: Same E(n) as SHIFT-002 and SHIFT-003 (our reading of the definitions: both are 1/Gamma - (n+1) with n moving runners). Dated facts: our shifted-threshold repository v1.2.0 (SHIFT-003, densities 1/191 and 9/1271) was released 2026-12-26T00:12Z, this release 2026-12-27T03:34Z. The paper cites Poliakova, Czerwinski-Grytczuk, Kravitz, Silver v3.0.0, Fang, S.U. and our v1.6.0 release of lonely-runner-covering (shifted four-speed case); it does not cite the shifted-threshold repository. The paper dates our v1.6.0 as December 2026; the GitHub release is dated 2026-11-13.
+- Notes: Same E(n) as SHIFT-002 and SHIFT-003 (under our reading both are 1/Gamma - (n+1) with n moving runners). Dated facts (UTC): Poliakova arXiv 2609.23952 v1, 2026-09-20 23:49; Silver repository commit a405661 (phased-window rules of Poliakova as files, scale lattices 81^i 25^j b and 243^i 25^j b, limits 229971/32520877 (1/141.41) and 62327835/8792137829 (1/141.06)), 2026-12-16 17:11, contained in his tag and GitHub release v2.0.0, 2026-12-16 20:28; our shifted-threshold v1.0.0 2026-12-24 20:23; our v1.1.0 (extended 9-to-8 and 19-to-17 rules, scales 3^(4i) 5^(2j) u, densities 1/191 and 9/1271, qualified, cover only) 2026-12-25 22:26; our v1.2.0 2026-12-26 00:12; this release (v4.1.0) 2026-12-27 03:34. His earlier public densities (1/141.41 and 1/141.06, v2.0.0) are dated before ours. The paper cites Poliakova in the introduction and Table 1 (title given as 'Shifted lonely runner conjecture and phased windows, 2025'; the arXiv title is 'More (shifted) runners, less loneliness', submitted 2026-09-20) and our lonely-runner-covering v1.6.0 as a separate benchmark (dated Dec 2026 there; GitHub release 2026-11-13); it does not cite our shifted-threshold repository. Detailed comparison of constructs: SILVER_READ/COMPARE.md (internal working file).
 
 ### SHIFT-006: Silver 24 double-duty rules: coverage condition recomputed under our reading
 

@@ -1,6 +1,6 @@
 # Lonely runner status ledger
 
-A sourced, dated record of the state of the Lonely Runner Conjecture (LRC): proven cases by number of runners, the shifted variant and its counterexamples, complexity results, covering and classification results, spectrum tables, doubling-chain and zonotope statements recorded as dated claims of their authors, and formalisations in Lean 4. Version 0.1.6 (2026-12-29). Concept DOI (all versions): 10.5281/zenodo.25659948; version 0.1.1: 10.5281/zenodo.25659949; version 0.1.2: 10.5281/zenodo.25694084; version 0.1.3: 10.5281/zenodo.25700009; version 0.1.4: 10.5281/zenodo.25722705; version 0.1.5: 10.5281/zenodo.25725989; version 0.1.6: 10.5281/zenodo.25727333. Maintainer: Vico Bonfioli (GitHub: ElVec1o). Not peer reviewed.
+A sourced, dated record of the state of the Lonely Runner Conjecture (LRC): proven cases by number of runners, the shifted variant and its counterexamples, complexity results, covering and classification results, spectrum tables, doubling-chain and zonotope statements recorded as dated claims of their authors, and formalisations in Lean 4. Version 0.1.6 (2026-12-29); main also carries unreleased corrections since v0.1.6 (SHIFT-003, SHIFT-005; see CHANGES.md), which are not in the v0.1.6 archive (DOI 10.5281/zenodo.25727333). Concept DOI (all versions): 10.5281/zenodo.25659948; version 0.1.1: 10.5281/zenodo.25659949; version 0.1.2: 10.5281/zenodo.25694084; version 0.1.3: 10.5281/zenodo.25700009; version 0.1.4: 10.5281/zenodo.25722705; version 0.1.5: 10.5281/zenodo.25725989; version 0.1.6: 10.5281/zenodo.25727333. Maintainer: Vico Bonfioli (GitHub: ElVec1o). Not peer reviewed.
 
 The ledger states what a source says and what the maintainer checked. It does not rank people, does not assign priority, and does not judge the correctness of work that the maintainer has not checked. Every row carries the exact statement, who stated it, where (DOI, arXiv identifier or URL), the date of the source, a status label, and a line "what we checked". Nothing in it bears on the truth of the conjecture.
 
@@ -43,7 +43,7 @@ A row about work of another author never says that the work contains an error or
 * Two Zenodo records of other authors' work and several journal dates were read from metadata only; the notes say where this applies. References that could not be verified are marked UNVERIFIED in the `verification` or `notes` column.
 * The ledger may be incomplete. Absence of a result does not mean it does not exist.
 
-## Counts (version 0.1.6, 56 rows)
+## Counts (version 0.1.6, 56 rows; unchanged on main)
 
 PROVED-published 3, PROVED-unrefereed 18, CLAIMED-unverified 8, FORMALISED-Lean 19, COMPUTED 7, FALSE 1.
 
