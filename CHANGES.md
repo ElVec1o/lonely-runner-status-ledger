@@ -50,6 +50,8 @@ Content, 51 rows (2 changed):
 * Dated fact, no row change: the tight-sets note (Tight sets and one added speed in the lonely runner problem, version 1.0.2, DOI 10.5281/zenodo.25723084, 2026-12-28) corrected its n = 8 row: the census to height 256 is in the paper of Yi, Gill, Kim and Bu (Prop 20.2, Table 4), and to height 40 in Section 6.3 of Cordella. No ledger row states an n = 8 census, so no row was changed.
 * Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
 
+DOI of version 0.1.5: 10.5281/zenodo.25725989 (read from the Zenodo API after the release; the archive record is dated 2026-12-28 in UTC). Recorded in a commit after the tag; the tag v0.1.5 is unchanged.
+
 ## 0.1.4 (2026-12-28)
 
 Content, 51 rows (1 changed):
