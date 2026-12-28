@@ -40,6 +40,16 @@ Content, 51 rows (2 added, 5 changed):
 
 DOI of version 0.1.3: 10.5281/zenodo.25700009 (read from the Zenodo API after the release). Recorded in a commit after the tag; the tag v0.1.3 is unchanged.
 
+## 0.1.5 (2026-12-29)
+
+Content, 51 rows (2 changed):
+
+* WORST-004 (changed): the Lean sources and the final CI log of the S_7 replay are now a public DOI record, ElVec1o/lrc-s7-worst-time-lean v1.0.0, DOI 10.5281/zenodo.25724702 (concept DOI 10.5281/zenodo.25724701; record read from the Zenodo API on 2026-12-29, published 2026-12-28). The label stays "verified in Lean (CI replay), modulo the listed assumptions"; the sentence "Lean sources not yet released as a DOI record" is replaced by the DOI. Dated facts unchanged: final run 52293637132 (2026-12-28), 6,302 parts, 20,114,769 leaves, about 137 job-hours, helper repository private. Assumptions unchanged and as in the Scope section of the repository README: reading of worstTime 6 (1/8) as Dubats' S_7; N_5 = 2 and N_6 = 2 inputs taken from earlier replays as hash-pinned artifacts, not recompiled; carried-over Lean pieces of earlier working sessions; Rust-generated statements reviewed by working sessions, not by Lean; not refereed. The url field now points to our record (it previously pointed to the repository of Dubats by mistake).
+* WORST-002 (changed, note only): cites the S_6 record DOI 10.5281/zenodo.25698706 as before; a note says that the S_6 and S_7 records are the two replay records of the same method.
+* Counts unchanged: 51 rows, FORMALISED-Lean 19, COMPUTED 5. README scope notes updated for WORST-004.
+* Dated fact, no row change: the tight-sets note (Tight sets and one added speed in the lonely runner problem, version 1.0.2, DOI 10.5281/zenodo.25723084, 2026-12-28) corrected its n = 8 row: the census to height 256 is in the paper of Yi, Gill, Kim and Bu (Prop 20.2, Table 4), and to height 40 in Section 6.3 of Cordella. No ledger row states an n = 8 census, so no row was changed.
+* Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
+
 ## 0.1.4 (2026-12-28)
 
 Content, 51 rows (1 changed):

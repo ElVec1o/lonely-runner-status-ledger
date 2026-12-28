@@ -14,8 +14,8 @@ authors:
     alias: ElVec1o
 license: CC-BY-4.0
 doi: 10.5281/zenodo.25659948
-version: 0.1.4
-date-released: 2026-12-28
+version: 0.1.5
+date-released: 2026-12-29
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25722705
