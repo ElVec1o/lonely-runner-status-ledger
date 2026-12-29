@@ -49,6 +49,16 @@ These changes are on the main branch only. They are not in the v0.1.6 tag or its
 * Counts unchanged: 56 rows. No statement of priority is made for either side.
 * Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
 
+## 0.1.8 (2026-12-29)
+
+Content, 73 rows (14 added, 3 changed). Dated facts only; records of other authors are recorded as claims and were not verified by the maintainer except where a row lists exact computations.
+
+* Dense window: WINDOW-003 to WINDOW-006 (Bettner and Rizzo, records 25582774, 25588808, 25588888, 25588819; version 1.0 of record 25582774 is 25545875), WINDOW-007 (Ren, record 25183000, record-page reading), WINDOW-008 (Hovden, record 25676425, statements only). The exact enumeration of the maintainer for N = 2,...,15 is stated in WINDOW-003 and WINDOW-008. WINDOW-002 (changed, notes only): the sentence on a range N <= 12,735 attributed to CASES-008 is replaced by dated references to these rows.
+* Time windows: TWIN-001 (ours, J(k,m), version 1.0.1 of lonely-runner-time-windows, 2026-12-01).
+* One-speed replacements and further records: SPEED-012 (H. Zhang, 25458894), SPEED-013 (Drillable, 25701835), SPEED-014 (Ogris repository and issue), CASES-013 (Olev, 25719776), CASES-014 (fireicecup repository). SPEED-010 (changed, notes only): dated references to SPEED-012 and SPEED-013.
+* Finiteness of the least lonely time: COVER-006 (Henriksson, 24752118), COVER-007 (Dubats, claim W50A). COVER-002 (changed, notes only): the finiteness criterion of that record is stated and the two rows are cross-referenced.
+* README: counts. Checks: `ledger-check` run on the final files; `ledger.json` and `LEDGER.md` regenerated; `SHA256SUMS` regenerated.
+
 ## 0.1.7 (2026-12-29)
 
 Content, 59 rows (3 added, 3 changed). Corrections since v0.1.6 now in the tagged version: SHIFT-003 (source and date corrected to v1.1.0 of the shifted-threshold repository, GitHub release 2026-12-25T22:26:50Z, Zenodo record 10.5281/zenodo.25642359; v1.2.0 named as a later version) and SHIFT-005 (notes: dated relations made exact, including the repository commit of 2026-12-16 of D. H. Silver; no statement of priority is made for either side). These two corrections were on main after the v0.1.6 archive and were not in it.
