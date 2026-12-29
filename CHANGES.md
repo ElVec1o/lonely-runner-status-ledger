@@ -58,6 +58,7 @@ Content, 73 rows (14 added, 3 changed). Dated facts only; records of other autho
 * One-speed replacements and further records: SPEED-012 (H. Zhang, 25458894), SPEED-013 (Drillable, 25701835), SPEED-014 (Ogris repository and issue), CASES-013 (Olev, 25719776), CASES-014 (fireicecup repository). SPEED-010 (changed, notes only): dated references to SPEED-012 and SPEED-013.
 * Finiteness of the least lonely time: COVER-006 (Henriksson, 24752118), COVER-007 (Dubats, claim W50A). COVER-002 (changed, notes only): the finiteness criterion of that record is stated and the two rows are cross-referenced.
 * README: counts. Checks: `ledger-check` run on the final files; `ledger.json` and `LEDGER.md` regenerated; `SHA256SUMS` regenerated.
+* DOI of this version: 10.5281/zenodo.25736282 (read from the Zenodo API on 2026-12-29, query by concept record 25659948; added in a commit after the tag).
 
 ## 0.1.7 (2026-12-29)
 
