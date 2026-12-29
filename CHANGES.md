@@ -49,6 +49,18 @@ These changes are on the main branch only. They are not in the v0.1.6 tag or its
 * Counts unchanged: 56 rows. No statement of priority is made for either side.
 * Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
 
+## 0.1.7 (2026-12-29)
+
+Content, 59 rows (3 added, 3 changed). Corrections since v0.1.6 now in the tagged version: SHIFT-003 (source and date corrected to v1.1.0 of the shifted-threshold repository, GitHub release 2026-12-25T22:26:50Z, Zenodo record 10.5281/zenodo.25642359; v1.2.0 named as a later version) and SHIFT-005 (notes: dated relations made exact, including the repository commit of 2026-12-16 of D. H. Silver; no statement of priority is made for either side). These two corrections were on main after the v0.1.6 archive and were not in it.
+
+* CHAIN-003 (added, COMPUTED): the doubling-chain conjecture B (at most ceil(k/2) doubling chains and not a dilate of {1,...,k} imply ML(V) > 1/(k+1)) and its sharpening B+, stated as conjectures of the maintainer with their computed support only: census for k = 4..8 at heights up to 256 (k = 4, 5, 6 at 512; k = 9, 10 at 128), tight sets in the window [1,2k] for the 20 primes 2k+1 up to 89, and a brute-force control for k = 13. The row records prior art as dated facts (Zhang, Goddyn and Wong; classifications for at most five speeds; claims of Silver, CHAIN-001; unrefereed claims of 1337isnot1337). No counterexample found in the ranges; no proof of any case beyond the literature; the data are unreleased.
+* CHAIN-004 (added, FORMALISED-Lean): the two-chain theorem for 3 <= k <= 1000 in Lean (standard axioms, compiled 2026-12-29), conditional tail hypothesis for k > 1000. The development files are unreleased, so the row is a dated statement of the maintainer, labelled as not yet checkable by readers (as WORST-003). Prior art: a claim of Silver (v4.2.0, Theorem 1.1) implies the strict part for k >= 25 and Dubickas (Glasnik Mat. 46 (2011), Theorem 1.1) for k >= 685, under our reading; the range not implied by these two is 3 <= k <= 24 plus the exceptional list {1,2,3} and {1,2,3,4}. No priority statement.
+* CPLX-010 (added, COMPUTED): decoder size experiment tied to CPLX-008: greedy needle sizes fit 42.7 + 21.5 ln C per C, exact dual lower bound about 15.5 C; inconclusive on removing the logarithm.
+* SHIFT-006 (changed): the row now records the full re-computation of computational sub-claims of the bundle of release v4.1.0 under our reading (Lemma 2.1 for all 68 rules, Table 2, density at three cutoffs, cutoff numbers, Table 3, samples of E(n) >= floor(n/88), explicit covers up to n = 100,000) and lists what was not recomputed (the proof of the asymptotic step, the union bound and jump-ahead lemma as proofs; the bundle scripts were not run). SHIFT-005 (changed): our_check now points to this list. No statement is made about the correctness of the proofs of the paper.
+* Not added: no new row for the status of N_7 (no natural row exists; a dated re-planning experiment on merged boxes found no saving and stays out of the ledger).
+* Counts: 59 rows, CLAIMED-unverified 8, COMPUTED 9, FORMALISED-Lean 20.
+* Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
+
 ## 0.1.6 (2026-12-29)
 
 Content, 56 rows (5 added). Rows for the releases v4.1.0 and v4.2.0 of D. H. Silver (repository silverdavi/lonely-runner, concept DOI 10.5281/zenodo.25305946):
