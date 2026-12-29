@@ -60,6 +60,7 @@ Content, 59 rows (3 added, 3 changed). Corrections since v0.1.6 now in the tagge
 * Not added: no new row for the status of N_7 (no natural row exists; a dated re-planning experiment on merged boxes found no saving and stays out of the ledger).
 * Counts: 59 rows, CLAIMED-unverified 8, COMPUTED 9, FORMALISED-Lean 20.
 * Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
+* DOI of this version: 10.5281/zenodo.25734974 (read from the Zenodo API on 2026-12-29, query by concept record 25659948; added in a commit after the tag).
 
 ## 0.1.6 (2026-12-29)
 
