@@ -333,11 +333,11 @@ Generated from `ledger.tsv` by `scripts/build_views.py`. Do not edit by hand; ed
 - Statement: Manuscript, Lean 4 proofs and certificate programs defining riffordN and proving covering statements used for N_d.
 - Who: V. Bonfioli (ElVec1o)
 - Source: doi:10.5281/zenodo.24966639; https://github.com/ElVec1o/covering-at-infinity
-- Lean: repo covering-at-infinity v1.0.1 (latest version 1.0.2 = 10.5281/zenodo.25602784)
+- Lean: repo covering-at-infinity v1.0.1 (latest version 1.0.3 = 10.5281/zenodo.25740439)
 - Axioms: standard axioms expected per README; not re-run for this ledger
 - What we checked: definitions are the basis of COVER-003 and COVER-004
 - Source verification: zenodo-api+http-200 2026-12-26
-- Notes: Concept DOI 10.5281/zenodo.24953579. Version 1.0.0 of this record is dated 2026-12-08 (Zenodo 10.5281/zenodo.24953580). The manuscript also contains a finiteness criterion for N_d (Theorem E: given N_{d-1} finite, N_d is finite if and only if the conjecture holds at the level 1/(d+2) and every tight tuple satisfies an order condition), the obstruction (Theorem L) and an explicit bound after a finite check (Theorem Eeff); these are written proofs, not in Lean. A criterion of the same form with a different hypothesis is stated in COVER-006 (record dated 2026-12-02), and a related claim in COVER-007; this record does not cite either.
+- Notes: Concept DOI 10.5281/zenodo.24953579. Version 1.0.0 of this record is dated 2026-12-08 (Zenodo 10.5281/zenodo.24953580). The manuscript also contains a finiteness criterion for N_d (Theorem E: given N_{d-1} finite, N_d is finite if and only if the conjecture holds at the level 1/(d+2) and every tight tuple satisfies an order condition), the obstruction (Theorem L) and an explicit bound after a finite check (Theorem Eeff); these are written proofs, not in Lean. A criterion of the same form with a different hypothesis is stated in COVER-006 (record dated 2026-12-02), and a related claim in COVER-007; version 1.0.3 (2026-12-29) cites and compares COVER-006, versions 1.0.0 to 1.0.2 did not; COVER-007 is not cited.
 
 ### COVER-003: N_5 = 2
 
@@ -382,7 +382,7 @@ Generated from `ledger.tsv` by `scripts/build_views.py`. Do not edit by hand; ed
 - Source: doi:10.5281/zenodo.24752118; https://zenodo.org/records/24752118
 - What we checked: Text read in full on 2026-12-29 (four pages). No statement on correctness. The decidability part depends on Theorem 11.1(i) of arXiv:2610.40694 in the form quoted, which we did not check; the program in the archive of the record was not downloaded or run. Under our reading the criterion of this record and Theorems L and E of COVER-002 have the same form (order test at the finitely many boundary phases of a tight tuple; perturbation with divergent time if an ordering fails). Arithmetic from the stated cutoff |a|^2 < kappa_m m(m+1)/2 with kappa_m = (m(m-1))^(m-2): 36 (m = 3), 1,440 (m = 4), 120,000 (m = 5), about 3.7e9 (m = 7). No dimension beyond m = 3 is carried out in the paper.
 - Source verification: zenodo-api 2026-12-29; text read 2026-12-29
-- Notes: Record created and published 2026-12-02; concept DOI 10.5281/zenodo.24752117; the paper is labelled a v1 AI-generated draft requiring independent review, and credits a model named GPT-6.2 Astra for the main AI contributions. COVER-002 (record dated 2026-12-08) states a finiteness criterion of the same form with the hypothesis that N_{d-1} is finite (Theorem E), an explicit bound after a finite check (Theorem Eeff) and the obstruction (Theorem L); COVER-002 does not cite this record, and this record does not cite COVER-002. The hypotheses differ: this record assumes the conjecture for fewer speeds only. The repository of COVER-007 cites 24752117.
+- Notes: Record created and published 2026-12-02; concept DOI 10.5281/zenodo.24752117; the paper is labelled a v1 AI-generated draft requiring independent review, and credits a model named GPT-6.2 Astra for the main AI contributions. COVER-002 (record dated 2026-12-08) states a finiteness criterion of the same form with the hypothesis that N_{d-1} is finite (Theorem E), an explicit bound after a finite check (Theorem Eeff) and the obstruction (Theorem L); COVER-002 cites this record from version 1.0.3 (2026-12-29) on, and this record does not cite COVER-002. The hypotheses differ: this record assumes the conjecture for fewer speeds only. The repository of COVER-007 cites 24752117.
 
 ### COVER-007: Finiteness of the worst lonely lap time is decidable, bound exp(exp(O(k log k))) (Dubats, claim W50A)
 
