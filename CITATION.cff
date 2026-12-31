@@ -18,6 +18,9 @@ version: 0.1.9
 date-released: 2026-12-31
 identifiers:
   - type: doi
+    value: 10.5281/zenodo.25817568
+    description: "Version 0.1.9"
+  - type: doi
     value: 10.5281/zenodo.25736282
     description: "Version 0.1.8"
   - type: doi
