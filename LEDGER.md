@@ -145,6 +145,16 @@ Generated from `ledger.tsv` by `scripts/build_views.py`. Do not edit by hand; ed
 - Source verification: github-api 2026-12-29
 - Notes: The repository shows one commit, dated 2026-12-26 (UTC). The README states a review by an AI system on 26 December 2026. Sets of the form {1,...,m} with k <= 10 added speeds are inside this family; the statement concerns ML, not a time window (TWIN-001).
 
+### CASES-015: LRC for n<=20 runners (claimed): shipped arithmetic of the k=10..19 route, recomputed
+
+- Status: **CLAIMED-unverified** (source date 2026-12-19)
+- Statement: Release v3.0.0 (2026-12-19) of the archive of CASES-008: for k=10..18 an induction on an lcm bound with 586 prime gates from C++ covering searches, and at k=19 a base of 128 together with 92 primes (his Priced.lean list; his Uniform.lean plan for k=19 lists 94). Under our reading the geometry lemmas are given as prose proofs, and the Lean theorems for n>=11 take geometry bounds, gate receipts and search outputs as hypotheses. Submitted to Bull. Aust. Math. Soc.; not refereed.
+- Who: D. H. Silver
+- Source: doi:10.5281/zenodo.25420817; https://github.com/silverdavi/lonely-runner/releases/tag/v3.0.0
+- What we checked: We have not checked this work and make no statement on its correctness. Under our reading we re-computed, in exact Rust integer and rational arithmetic and only on the shipped data, the arithmetic of the floor, lcm and cell data: 925 of 925 floor inequalities at k=19, ten of ten comparisons C_k <= L_k for k=10..19, and 27 of 27 cells (351 prefix inequalities) reproduce. The k=19 comparison depends on which prime list is meant (92 primes in the floor route, 94 primes in the Uniform.lean plan); we did not resolve which is intended. His shipped inventory still lists 17 rows for k=19 as pending, while his text states none; we did not trace this. The prime gates (C++ searches) and the geometry lemmas were not examined by us.
+- Source verification: local exact-Rust recomputation 2026-12-29; zenodo-api 2026-12-26
+- Notes: Related to CASES-008 (same archive; CASES-009 to CASES-012 are other named sub-claims). The unrefereed claim of Allikvere for n=14 and n=15 (CASES-006) is a separate claim and is kept separate; if both claims hold, the open range for the unconstrained conjecture would start above 20 runners. The author credits earlier public work of ours in his monograph. No contact with the author.
+
 ## Shifted
 
 ### SHIFT-001: Shifted LRC is false
