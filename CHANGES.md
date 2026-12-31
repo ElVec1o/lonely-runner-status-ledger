@@ -49,6 +49,14 @@ These changes are on the main branch only. They are not in the v0.1.6 tag or its
 * Counts unchanged: 56 rows. No statement of priority is made for either side.
 * Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
 
+## 0.1.9 (2026-12-31)
+
+Content, 74 rows (1 added, 2 changed). Dated facts only; records of other authors are recorded as claims and were not verified by the maintainer except where a row lists exact computations.
+
+* CASES-015 (new): the shipped arithmetic of the k=10..19 route of the archive of CASES-008 (D. H. Silver, v3.0.0, 2026-12-19), recomputed by us in exact Rust integer and rational arithmetic on the shipped data only; label CLAIMED-unverified. Under our reading 925 of 925 floor inequalities at k=19, ten of ten comparisons C_k <= L_k for k=10..19, and 27 of 27 cells (351 prefix inequalities) reproduce. The k=19 comparison depends on which prime list is meant (92 primes in one file, 94 in another); we did not resolve which is intended. The prime gates (C++ searches) and the geometry lemmas were not examined by us. No statement is made on the correctness of the claim.
+* COVER-002, COVER-006 (changed, notes and Lean field only): version 1.0.3 of the covering-at-infinity record (2026-12-29, DOI 10.5281/zenodo.25740439) cites the record of COVER-006; the notes of both rows now say so, and say that versions 1.0.0 to 1.0.2 did not. Version 0.1.8 stated that the two records do not cite each other; that holds for versions 1.0.0 to 1.0.2 only.
+* README: counts and version line. Checks: `scripts/build_views.py` and `ledger-check` run on the final files; `SHA256SUMS` regenerated.
+
 ## 0.1.8 (2026-12-29)
 
 Content, 73 rows (14 added, 3 changed). Dated facts only; records of other authors are recorded as claims and were not verified by the maintainer except where a row lists exact computations.
