@@ -131,3 +131,13 @@ No version number, tag or DOI; the counts in `README.md` still describe version 
 * UNIV-001, UNIV-002, UNIV-003 (new): dated chronology of universal clearance statements (Hu and Jing, Dubats 10.5281/zenodo.25406094, Silver clearance-palomar); dated facts only. The DOI 25406094 is the record of Dubats.
 * SPEED-010, SPEED-011 (changed, notes only): a clarification that the recorded statement is Kravitz's original spectrum statement, distinct from the Giri-Kravitz Conjecture 1.5 of formal-conjectures issue 13235 and pull request 13236.
 * Checks: `build_views.py` and `check.sh` run; `SHA256SUMS` regenerated.
+
+## Unreleased, second additions (on main, 2027-01-02)
+
+No version number, tag or DOI. Sourcing limits of the previous additions fixed:
+
+* UNIV-001: arXiv record and PDF read (title, authors as listed, submission 2026-10-16, v1 only, Theorem 1.1, meaning of n, no numerical c printed); caveat "not re-read" removed for those items only.
+* UNIV-002: Dubats' Zenodo record 25406094, repository and statement file read; dates of the repository claim (2026-12-16) and of the Lean claim (2026-12-17) recorded; licence facts; Lean not run.
+* UNIV-003: now cites the v2.0.0 archive 10.5281/zenodo.25305947 (2026-12-16); release and commit times of v2.0.0 recorded; location of the priority sentence given.
+* WINDOW-010: table published as reports/window_N2_40_table.tsv with reports/window_N2_40_README.md (39 rows, about 2 KB, no certificates); program source not yet published.
+* Checks: `build_views.py` and `check.sh` run; `SHA256SUMS` regenerated.
