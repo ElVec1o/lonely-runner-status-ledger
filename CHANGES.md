@@ -118,3 +118,16 @@ Content, 51 rows (1 changed):
 * Checks: `ledger-check` run on the final files; `SHA256SUMS` regenerated after the last edit.
 
 DOI of version 0.1.4: 10.5281/zenodo.25722705 (read from the Zenodo API after the release). Recorded in a commit after the tag; the tag v0.1.4 is unchanged.
+
+## Unreleased additions since v0.1.9 (on main, 2027-01-02)
+
+No version number, tag or DOI; the counts in `README.md` still describe version 0.1.9. The file `ledger.tsv` on main has 81 rows (7 added, 3 changed).
+
+* WINDOW-009 (new): full edition of Lonely Runner VIII (Hovden, Zenodo 25844959, record created 2027-01-01, manuscript dated 2026-12-26), as stated; the Lean archive was read for statements only (nothing built or run); author-stated human review is cursory; CLAIMED-unverified.
+* WINDOW-010 (new, COMPUTED): our exact enumeration for N = 2..40 (two implementations to N = 37, one for N = 38..40) reproduces the printed equality list, 0 mismatches.
+* WINDOW-008 (changed): our_check and notes updated with the extended enumeration and a pointer to WINDOW-009.
+* CASES-016 (new): Demin, Zenodo 25885723 (2027-01-02), as stated; not checked by us.
+* SPEC-002 (new): Silver, fixed-core spectra and cutoffs 1/4 and 1/8 (DOI 10.5281/zenodo.25771794), as stated; not checked by us.
+* UNIV-001, UNIV-002, UNIV-003 (new): dated chronology of universal clearance statements (Hu and Jing, Dubats 10.5281/zenodo.25406094, Silver clearance-palomar); dated facts only. The DOI 25406094 is the record of Dubats.
+* SPEED-010, SPEED-011 (changed, notes only): a clarification that the recorded statement is Kravitz's original spectrum statement, distinct from the Giri-Kravitz Conjecture 1.5 of formal-conjectures issue 13235 and pull request 13236.
+* Checks: `build_views.py` and `check.sh` run; `SHA256SUMS` regenerated.

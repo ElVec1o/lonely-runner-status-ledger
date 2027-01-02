@@ -639,7 +639,7 @@
       "axioms": "standard axioms per the Lean-sources README (clean build covers module group Gap.All only)",
       "our_check": "limits of the clean build stated in the Lean-sources README",
       "verification": "zenodo-api+http-200 2026-12-26",
-      "notes": "v1.0.1; v1.0.0 = 10.5281/zenodo.24531020 (2026-11-25); concept DOI 10.5281/zenodo.24531019. Records with statements of the same form for part of the content, dated and not checked by us in full: H. Zhang, 10.5281/zenodo.25458894 (2026-12-21; SPEED-012) and Drillable, 10.5281/zenodo.25701835 (2026-12-28; SPEED-013). Neither lists this record among its references. Related sources: Goddyn-Wong, Kravitz (2021), Fan-Sun (arXiv:2306.10417) and Y. Zhang (arXiv:2608.13599)."
+      "notes": "v1.0.1; v1.0.0 = 10.5281/zenodo.24531020 (2026-11-25); concept DOI 10.5281/zenodo.24531019. Records with statements of the same form for part of the content, dated and not checked by us in full: H. Zhang, 10.5281/zenodo.25458894 (2026-12-21; SPEED-012) and Drillable, 10.5281/zenodo.25701835 (2026-12-28; SPEED-013). Neither lists this record among its references. Related sources: Goddyn-Wong, Kravitz (2021), Fan-Sun (arXiv:2306.10417) and Y. Zhang (arXiv:2608.13599). Clarification (2027-01-02): the statement recorded here concerns Kravitz's original spectrum statement. A separate statement, Conjecture 1.5 of Giri and Kravitz (D(S(n)) = S(n-1), as described in the GitHub issue), is the subject of formal-conjectures issue 13235 and pull request 13236 (open, 2026-12-30, as stated there: cases n = 2, 3); it is a different statement and is not treated in this row."
     },
     {
       "id": "SPEED-011",
@@ -655,7 +655,7 @@
       "axioms": "-",
       "our_check": "our Lean statement cor_6_2_odd_den (SPEED-004) addresses the odd-denominator part",
       "verification": "arxiv-abs 2026-12-26",
-      "notes": "The Fan-Sun primary source was not located in this run (UNVERIFIED); it is named in the abstract of 2609.03444."
+      "notes": "The Fan-Sun primary source was not located in this run (UNVERIFIED); it is named in the abstract of 2609.03444. Clarification (2027-01-02): the statement recorded here concerns Kravitz's original spectrum statement. A separate statement, Conjecture 1.5 of Giri and Kravitz (D(S(n)) = S(n-1), as described in the GitHub issue), is the subject of formal-conjectures issue 13235 and pull request 13236 (open, 2026-12-30, as stated there: cases n = 2, 3); it is a different statement and is not treated in this row."
     },
     {
       "id": "SPEC-001",
@@ -1037,9 +1037,9 @@
       "status": "CLAIMED-unverified",
       "lean_ref": "-",
       "axioms": "-",
-      "our_check": "Statements only; proofs and Lean sources are withheld, so nothing about them was checked. Computed by us (exact integer program, not published): all subsets V of {1,...,2N} with |V| = N-1 and gcd(V) = 1 for N = 2,...,15; ML as the maximum over t = a/(u+v), u <= v in V. Results: 0 sets with ML < 1/N; the sets with ML = 1/N are exactly those of the stated classification (N = 5: {1,2,3,4} and {1,3,4,7}; N = 6: {1,...,5} and {1,3,4,5,9}; N = 8: {1,...,7}, {1,4,5,6,7,11,13} and {1,2,3,4,5,7,12}; N = 14: {1,...,13} and {1,...,11,13,24}; N = 2, 3, 4, 7, 9,...,13 and 15: {1,...,N-1} only), 0 mismatches for each N; no set with 1/N < ML < 1/N + 1/(4N^2); for N = 3,...,15 the least ML above 1/N is 2/(2N-1). Sets with gcd > 1, repeated speeds and N > 15 were not enumerated.",
+      "our_check": "Statements only; proofs and Lean sources are withheld, so nothing about them was checked. Computed by us (exact integer program, not published): all subsets V of {1,...,2N} with |V| = N-1 and gcd(V) = 1 for N = 2,...,15; ML as the maximum over t = a/(u+v), u <= v in V. Results: 0 sets with ML < 1/N; the sets with ML = 1/N are exactly those of the stated classification (N = 5: {1,2,3,4} and {1,3,4,7}; N = 6: {1,...,5} and {1,3,4,5,9}; N = 8: {1,...,7}, {1,4,5,6,7,11,13} and {1,2,3,4,5,7,12}; N = 14: {1,...,13} and {1,...,11,13,24}; N = 2, 3, 4, 7, 9,...,13 and 15: {1,...,N-1} only), 0 mismatches for each N; no set with 1/N < ML < 1/N + 1/(4N^2); for N = 3,...,15 the least ML above 1/N is 2/(2N-1). Update 2027-01-02: the exact enumeration was extended to every gcd (gcd 1 and gcd > 1) and every N = 2,...,40 (see WINDOW-010: N = 2..37 with two independent implementations, N = 38..40 with one); the list of sets with ML = 1/N equals, for every N = 2,...,40, the list given by the printed rule of this record (doubling sets with admissible D, the three sporadic sets, and the dilates gR), 0 mismatches, and no ML value lies strictly between 1/N and 2/(2N-1). Lists with a repeated magnitude were checked through their supports for N = 3,...,14 (every support of size 1..N-2 has ML at least 2/(2N-1)). N > 40 was not enumerated.",
       "verification": "zenodo-api 2026-12-29; record text read 2026-12-29",
-      "notes": "Edition v0.5.0 (stripped) dated 2026-12-27; concept DOI 10.5281/zenodo.25676424. The record states that human review has been cursory, that no proof has been validated by a human, and that Codex and Claude assisted. Its reference list (read in full on 2026-12-29) does not contain our records. Related statement of height 2N with 2N+1 prime: WINDOW-002 and WINDOW-003."
+      "notes": "Edition v0.5.0 (stripped) dated 2026-12-27; concept DOI 10.5281/zenodo.25676424. The record states that human review has been cursory, that no proof has been validated by a human, and that Codex and Claude assisted. Its reference list (read in full on 2026-12-29) does not contain our records. Related statement of height 2N with 2N+1 prime: WINDOW-002 and WINDOW-003. The full edition of this record (manuscript with proofs and a Lean archive, Zenodo 25844959, 2027-01-01) is row WINDOW-009."
     },
     {
       "id": "TWIN-001",
@@ -1184,6 +1184,118 @@
       "our_check": "We have not checked this work and make no statement on its correctness. Under our reading we re-computed, in exact Rust integer and rational arithmetic and only on the shipped data, the arithmetic of the floor, lcm and cell data: 925 of 925 floor inequalities at k=19, ten of ten comparisons C_k <= L_k for k=10..19, and 27 of 27 cells (351 prefix inequalities) reproduce. The k=19 comparison depends on which prime list is meant (92 primes in the floor route, 94 primes in the Uniform.lean plan); we did not resolve which is intended. His shipped inventory still lists 17 rows for k=19 as pending, while his text states none; we did not trace this. The prime gates (C++ searches) and the geometry lemmas were not examined by us.",
       "verification": "local exact-Rust recomputation 2026-12-29; zenodo-api 2026-12-26",
       "notes": "Related to CASES-008 (same archive; CASES-009 to CASES-012 are other named sub-claims). The unrefereed claim of Allikvere for n=14 and n=15 (CASES-006) is a separate claim and is kept separate; if both claims hold, the open range for the unconstrained conjecture would start above 20 runners. The author credits earlier public work of ours in his monograph. No contact with the author."
+    },
+    {
+      "id": "WINDOW-009",
+      "topic": "dense window",
+      "claim": "Equality at twice the runner count, full edition with proofs and Lean archive (Hovden, Lonely Runner VIII)",
+      "statement": "As stated: for every N >= 2, every list of N-1 positive integers (repetition allowed) of height at most 2N has a lonely time; classification of ML = 1/N for gcd 1 (doubling sets (R minus D) union 2D with D admissible, and three sporadic sets for N = 5, 6, 8), the dilates gR for g >= 2 with g(N-1) <= 2N; every other list has ML at least 1/N + 1/(4N^2). Also as stated: height at most 3k/2 (elementary), prime tests, and the structure for N >= 3461. The proof is organised by ranges (rational tests to N = 53, enumeration to 64, SAT certificates to 1000, prime and block tests, order certificates to 2^64, a composite-denominator argument from 2^63) and uses Theorem 1 of the author's Paper II. Verification section as stated: Lean 4.37.1 with Mathlib, 621 modules, headline declarations Ray.VIII.primitive, Ray.VIII.all_lists, Ray.VIII.bounded_list, Ray.VIII.tao.",
+      "who": "R. Hovden",
+      "doi": "10.5281/zenodo.25844959",
+      "url": "https://zenodo.org/records/25844959",
+      "date": "2027-01-01",
+      "status": "CLAIMED-unverified",
+      "lean_ref": "-",
+      "axioms": "-",
+      "our_check": "Under our reading, 2027-01-02: (1) the printed statements (Theorem 7, Corollary 8, Section on verification) were read in the PDF of the record. (2) The Lean archive (184,513,986 bytes, md5 equal to the record checksum) was downloaded and only its statements and files were read: toolchain leanprover/lean4:v4.37.1; 621 lines in checks/modules.txt; no lakefile in the archive (custom replay.py); a static text scan found 0 occurrences of sorry, axiom, native_decide, unsafe, implemented_by, opaque, extern and #eval; decide +kernel appears in 102 files; set_option maxHeartbeats 0 appears in about 515 files; 15 files read trace data files at elaboration and add the resulting theorems with addDecl (kernel-checked). The headline declarations are theorems whose hypotheses are only the bounds shown (Ray.VIII.tao: 1 <= k and the height cap; Ray.VIII.primitive: 2 <= N). The archive's own transcript (checks/scope.txt, not reproduced by us) lists propext, Classical.choice, Quot.sound for the listed declarations. We built nothing, ran no Lean, replayed nothing, and did not compare the Lean definitions of admissible doubling with the printed ones beyond reading them. (3) The author states that human review has been cursory, that no human has validated the proofs, and that the correspondence between formal and printed arguments remains to be reviewed; he credits Codex and Claude. (4) Numerical content: our own exact enumeration (WINDOW-010) reproduces the printed equality list for N = 2,...,40. We have not checked any proof.",
+      "verification": "zenodo-api 2027-01-02 (record created 2027-01-01, metadata publication date 2026-12-27, version v0.5.0-full); PDF and archive read 2027-01-02",
+      "notes": "Manuscript dated 2026-12-26; the statements-only edition is WINDOW-008 (10.5281/zenodo.25676425, 2026-12-27). Dated relation to our records, under our reading: Theorem D (WINDOW-002; public DOI 2026-10-17) and our Lean table for every m <= 126 (2026-11-09) concern the slice of height 2k of the printed Corollary 8 and are earlier special cases of it; the height 2k+2 classification for every N, and the composite case for all N, are stated in this record (statement edition 2026-12-27, full edition 2027-01-01). The record credits Ren (WINDOW-007) for a height-slightly-above-2N existence statement of 2026-12-14. The reference list of the record does not contain our records (read 2027-01-02). The 1/N + 1/(4N^2) gap is claimed only inside height 2N; under our reading it does not conflict with the unrestricted-height statements of the ledger. Bettner and Rizzo records of 2027-01-01 (10.5281/zenodo.25856943 and 10.5281/zenodo.25870098, record pages only, not in this ledger) cite this classification. Concept DOI not recorded. AI-assisted as stated by the author (Codex and Claude)."
+    },
+    {
+      "id": "WINDOW-010",
+      "topic": "dense window",
+      "claim": "Exact enumeration for height 2N, N = 2..40: the lists with ML = 1/N (ours)",
+      "statement": "For every N = 2,...,40: the subsets V of {1,...,2N} with |V| = N-1 (every gcd) and ML(V) < 2/(2N-1) are exactly the lists with ML = 1/N given by the printed rule of WINDOW-009 (sets (R minus D) union 2D with D admissible: 2d >= N and gcd(d,f) > 1 for all N-d <= f < 2(N-d); the sporadic sets {1,3,4,7} (N=5), {1,3,4,5,9} (N=6), {1,4,5,6,7,11,13} (N=8); and the dilates gR with g >= 2, g(N-1) <= 2N). No ML value lies in the open interval (1/N, 2/(2N-1)); the value 2/(2N-1) is attained (for N = 31..40 by the set {1,...,N-2, 2N-2}). Counts of surviving sets per N are in the tables of the reports of the maintainer; for example 4 sets at N = 2 and N = 8, 3 sets at N = 3, 5, 6, 14, 20, 26, 32, 33 and 38, and 2 sets at N = 4, 7 and 9.",
+      "who": "V. Bonfioli (ElVec1o)",
+      "doi": "-",
+      "url": "https://github.com/ElVec1o/lonely-runner-status-ledger",
+      "date": "2027-01-02",
+      "status": "COMPUTED",
+      "lean_ref": "-",
+      "axioms": "-",
+      "our_check": "Exact integer branching search in Rust over hitting sets of bad times. Lemma used (proof sketch written by us, not Lean): the maximum of min over v of the distance of vt to the nearest integer is attained at some t = a/q in lowest terms with q dividing u+v for some u <= v in V, so q <= 4N for V in [1,2N]. The lemma was checked against dense rational grids for 90,000 random sets (N = 2..10), 0 differences. Two independent implementations (the second written without copying the code of the other) give identical survivor lists for N = 2,...,37; for N = 38, 39, 40 only one implementation finished (the second was stopped on purpose; partial checkpoints only, no claim from them). Controls: survivor lists of both implementations equal a brute-force enumeration of all C(2N,N-1) subsets for N = 2..12; removing candidate times of chosen denominator classes produces false survivors in all 20 configurations tried, and the control counter detects every one (the test is sensitive); threshold exactly 1/N gives 0 survivors for N = 2..36; certificate files (search tree) for N = 2..24 pass an independent checker that recomputes the bad sets from the definition. Repeated magnitudes: checked through supports for N = 3..14 only. The program data is not public and not in Lean; the rows of the table are not available to readers yet. N > 40 was not enumerated and nothing is claimed for it.",
+      "verification": "local exact-Rust computation 2027-01-02; table of 39 rows (N = 2..40) in the maintainer's local report",
+      "notes": "Supersedes the range N = 2..15 of the computation recorded in WINDOW-008. It is a computation of ours on the printed rule of WINDOW-009, and not a check of any proof. Written with AI assistance (Claude); no human expert has read the code."
+    },
+    {
+      "id": "CASES-016",
+      "topic": "cases",
+      "claim": "Replacements of a dilated interval without height bound; twenty-speed classification (Demin, claimed)",
+      "statement": "As stated in the record: start from {D, 2D, ..., (N-1)D}, delete r terms and insert r distinct integers outside it, no bound on the height. Theorem A: if 96r <= N then L(V) >= 1/N; equality forces a distinct partner for each deleted term, and an insertion outside the multiples of D, or a deleted term coprime to N, forces strict inequality. Theorem B: 15r <= N under local conditions on q/phi(q) at the deleted terms. Theorem C: at least N-1-r speeds in D{1,3,...,2N-1} and 18r <= N give L > 1/N. Theorem D: for twenty speeds, sets with at least 20, 19 or 18 entries among the 100, 64 or 38 smallest multiples of a step (with the other entries free) have L > 1/21 except the dilates of {1,...,20}.",
+      "who": "D. Demin",
+      "doi": "10.5281/zenodo.25885723",
+      "url": "https://zenodo.org/records/25885723",
+      "date": "2027-01-02",
+      "status": "CLAIMED-unverified",
+      "lean_ref": "-",
+      "axioms": "-",
+      "our_check": "Not checked by us. Under our reading, 2027-01-02, we read the abstract, the statements of Theorems A to D and the section relating the result to other work in the PDF of the record; we did not read or check any proof and ran no computation on it. We make no statement on its correctness.",
+      "verification": "zenodo-api 2027-01-02 (created and published 2027-01-02); PDF read 2027-01-02",
+      "notes": "Described in the record as computer-assisted; no Lean sources and no statement on AI use were seen by us. Overlap, under our reading: the time-window statements J(k,m) of TWIN-001 (10.5281/zenodo.24721483) concern the existence of a lonely time for [m] together with k added speeds, a different statement from the height-free threshold L >= 1/N above, so the two are not in conflict; both treat finite replacements of an interval-like set. The record relates itself to Pezzullo (a 700r <= N statement, not located by us), Alvarez, Wang and Silver (CASES-008); its reference list does not contain our records (read 2027-01-02). Related ledger rows: CASES-013, CASES-014, SPEED-009, SPEED-010."
+    },
+    {
+      "id": "SPEC-002",
+      "topic": "spectrum",
+      "claim": "Fixed-core spectra and exact core-uniform cutoffs 1/4 and 1/8 (Silver, claimed)",
+      "statement": "As stated in the repository README and paper: spectra S_r(B) of families with a fixed core B, a collapse of top orders, a counterexample of value 31/102 at every depth, and exact core-uniform cutoffs 1/4 (for d = 2) and 1/8 (for d = 3). Paper \"Lonely runners at equality and with shifted starts\" (version 5.0.0) also states shifted bounds (CPLX and SHIFT rows) that are separate items.",
+      "who": "D. H. Silver",
+      "doi": "10.5281/zenodo.25771794",
+      "url": "https://github.com/silverdavi/lonely-runner-spectra-palomar",
+      "date": "2026-12-29",
+      "status": "CLAIMED-unverified",
+      "lean_ref": "-",
+      "axioms": "-",
+      "our_check": "Not checked by us. Under our reading, 2027-01-02, we read the README, the Lean statement file Challenge.lean and the paper sources of the clone; we did not compile the Lean code (stated there: 90 modules, standard axioms) and did not check any proof or computation. We make no statement on its correctness.",
+      "verification": "zenodo-api 2027-01-02 (version 5.0.0 created 2026-12-29); repository read 2027-01-02",
+      "notes": "The Lean development of the fixed-core spectra is public in version v4.0.0 of the author's repository since 2026-12-24 (as stated there). The repository cites our record 10.5281/zenodo.25723084 as the one-variable fixed-base setting that it extends (read in formalization.yaml and Challenge.lean). Global spectra (SPEC-001, SPEED-010) are a different object from fixed-core spectra. Unrefereed; AI-assisted as stated by the author. Related: SHIFT-005, SHIFT-006, CHAIN-001, ZONO-001 (same paper series, concept DOI 10.5281/zenodo.25305946)."
+    },
+    {
+      "id": "UNIV-001",
+      "topic": "universal clearance",
+      "claim": "Universal lower bound ML(V) > (1+c)/(2n) with an absolute constant c (Hu and Jing)",
+      "statement": "Abstract as read: ML(V) exceeds (1+c)/(2n) for an absolute constant c > 0, n being the parameter of the abstract (its relation to the number of speeds was not re-read by this seat).",
+      "who": "Hu and Jing",
+      "doi": "-",
+      "url": "https://arxiv.org/abs/2610.23790",
+      "date": "2026-10-16",
+      "status": "PROVED-unrefereed",
+      "lean_ref": "-",
+      "axioms": "-",
+      "our_check": "Not checked by us; abstract only (read by the sweep seat 2027-01-02). The exact form of the statement, the values of c and the counting of runners in the abstract were not re-read by this seat.",
+      "verification": "arxiv id and date as recorded in the sweep report of 2027-01-02 (abstract page); not re-queried in this run",
+      "notes": "Chronology of explicit constants for the universal statement (dated facts only): Ren, 10.5281/zenodo.25183000 (2026-12-14), a proportion-of-times statement with 0.504/n (WINDOW-007, record page only); Silver 0.505/k, public in the repository silverdavi/lonely-runner v2.0.0 on 2026-12-16 (UNIV-003); Dubats 0.5275/k in Lean, 2026-12-19 (UNIV-002). Tao (2018) and Bedert (arXiv 2511.16636, 2025-11-20) are earlier additive-excess statements, not re-read for this row. These are constant-factor statements for large k and are of a different kind from the exact values of the classes in the other rows."
+    },
+    {
+      "id": "UNIV-002",
+      "topic": "universal clearance",
+      "claim": "Universal clearance ML(V) >= 211/(400k) = 0.5275/k in Lean (Dubats)",
+      "statement": "As stated in the record and repository: an explicit constant 211/(400k) = 0.5275/k for the universal lower bound on ML for k speeds, with Lean 4 sources.",
+      "who": "D. Dubats (GitHub account manthedan)",
+      "doi": "10.5281/zenodo.25406094",
+      "url": "https://zenodo.org/records/25406094",
+      "date": "2026-12-19",
+      "status": "CLAIMED-unverified",
+      "lean_ref": "-",
+      "axioms": "-",
+      "our_check": "Not checked by us. The record (title: Lonely Runner and Additive Combinatorics, Lean 4 Formalizations, v1.0.0) was read by the sweep seat at page level and the constant is quoted from the sweep report and from the README of Silver's clearance-palomar repository (which calls this constant sharper than its own); we did not open the Lean sources. No statement on correctness.",
+      "verification": "zenodo-api 2027-01-02 (created 2026-12-19, author Dubats, Daniel, v1.0.0)",
+      "notes": "This DOI is the record of Dubats; it was attributed to Silver in an earlier unchecked note, which is corrected here. See UNIV-001 for the chronology, WORST-001 and COVER-007 for other statements of the same author."
+    },
+    {
+      "id": "UNIV-003",
+      "topic": "universal clearance",
+      "claim": "Universal clearance ML(V) > 101/(200k) = 0.505/k (Silver, claimed, Lean)",
+      "statement": "As stated in the repository (Challenge.lean and README): for every finite set V of k >= 2 positive integers and 0 <= delta <= 1/100, delta + (12/5) vac(V,(1+delta)/(2k)) > 1/100; consequences ML(V) > 101/(200k) and half-radius vacancy above 1/240. Further conditional statements in the same repository: 0.60035/k (sparse case) and 0.6017/k (prime profile) under structural hypotheses. Stated: Lean 4.36, 130 modules, no sorry or native_decide, standard axioms.",
+      "who": "D. H. Silver",
+      "doi": "10.5281/zenodo.25771794",
+      "url": "https://github.com/silverdavi/lonely-runner-clearance-palomar",
+      "date": "2026-12-16",
+      "status": "CLAIMED-unverified",
+      "lean_ref": "-",
+      "axioms": "-",
+      "our_check": "Not checked by us. Under our reading, 2027-01-02, we read the README, the statements in Challenge.lean (stated with sorry in the comparator format) and the yaml file; we did not compile anything and did not check any proof. No statement on correctness.",
+      "verification": "repository read 2027-01-02; the DOI 10.5281/zenodo.25771794 is the version 5.0.0 record of the paper series (zenodo-api 2027-01-02)",
+      "notes": "Date: the content is public in the repository silverdavi/lonely-runner, version v2.0.0, on 2026-12-16; the separate repository clearance-palomar was created on 2026-12-30. The README states that the constant of Dubats (UNIV-002) is sharper and claims no priority on the universal constant. Arithmetic note: 1/(k+1) is at least 0.505/k for k >= 2, so where the conjecture itself is known the bound is implied; it is a statement for large k. See UNIV-001 for the chronology. Unrefereed; AI-assisted as stated by the author."
     }
   ]
 }
